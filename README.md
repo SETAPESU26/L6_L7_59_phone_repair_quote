@@ -32,4 +32,4 @@ defensive fixes and the limits of fuzz testing; these are not quoted handout que
 Reports can be rebuilt from saved evidence using `python tools/build_reports.py`
 after installing `reportlab` and `pillow`. The screenshot step uses headless Chrome.
 Before-fix logs are preserved from the original source; rebuilding reports does not
-rerun the buggy source or change test results.
+rerun the buggy source or change test results.   
